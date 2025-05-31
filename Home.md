@@ -1,6 +1,8 @@
 [Welcome to the brailleblaster wiki!
 ](https://github.com/barionleg/brailleblaster/wiki/Home)
 
+L:/Clones_github/braille_ok/morse-gh-pages/manualV2_1.html
+
 
 https://github.com/barionleg/brailleblaster/releases/tag/continuous
 
