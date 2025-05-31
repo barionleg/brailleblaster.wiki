@@ -2,6 +2,10 @@
 ](https://github.com/barionleg/brailleblaster/wiki/Home)
 
 
+https://github.com/barionleg/brailleblaster/releases/tag/continuous
+
+
+
 https://www.brailleblaster.org/download.php
 
 
