@@ -1,6 +1,8 @@
 [Welcome to the brailleblaster wiki!
 ](https://github.com/barionleg/brailleblaster/wiki/Home)
 
+[BrailleBlaster-tutoreal-on-d'wordginal-Physic-Chemie-Pycckuuü](https://github.com/barionleg/brailleblaster/wiki/BrailleBlaster-tutoreal-on-d'wordginal-Physic-Chemie-Pyccku%C3%BC)
+
 L:/Clones_github/braille_ok/morse-gh-pages/manualV2_1.html
 
 
