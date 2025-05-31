@@ -2,6 +2,8 @@
 ](https://github.com/barionleg/brailleblaster/wiki/Home)
 
 
+https://www.brailleblaster.org/download.php
+
 
 # BrailleBlaster
 
